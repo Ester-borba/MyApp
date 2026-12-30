@@ -4,7 +4,7 @@ const app = express();
 
 app.get("/", (req, res) => {
   res.json({
-    mensagem: "Fullstack Developer - Curso Docker 5",
+    mensagem: "Fullstack Developer - Curso Docker",
     status: "OK"
   });
 });
